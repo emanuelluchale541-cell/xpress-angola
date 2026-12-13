@@ -1,733 +1,768 @@
 <!DOCTYPE html>
 <html lang="pt-AO">
 <head>
-<meta name="google-site-verification" content="5d_UOAJAEt9mQaaoVYXElt4eRjKAulhSVtorTwQNpBQ">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>XPRESS ANGOLA | Mobilidade & Conforto</title>
-<meta name="description" content="XPRESS ANGOLA. Compra e venda de viaturas, serviços automóveis, imóveis, vivendas e terrenos em Luanda.">
+<title>XPRESS ANGOLA | Viaturas, Imóveis e Serviços em Luanda</title>
+
+<meta name="description" content="XPRESS ANGOLA: compra e venda de viaturas, serviços automóveis, vivendas, terrenos e arrendamento de imóveis em Luanda. Entre em contacto connosco.">
+
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta name="author" content="XPRESS ANGOLA">
 <meta name="theme-color" content="#081629">
+
+<link rel="canonical" href="https://emanuelluchale541-cell.github.io/xpress-angola/">
+
+<!-- GOOGLE SITE VERIFICATION -->
+<meta name="google-site-verification" content="5d_UOAJAEt9mQaaoVYXElt4eRjKAulhSVtorTwQNpBQ">
+
+<!-- OPEN GRAPH: WHATSAPP, FACEBOOK -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_AO">
+<meta property="og:site_name" content="XPRESS ANGOLA">
+<meta property="og:title" content="XPRESS ANGOLA | Mobilidade & Conforto">
+<meta property="og:description" content="Viaturas, serviços automóveis, vivendas e terrenos. Descubra as oportunidades da XPRESS ANGOLA em Luanda.">
+<meta property="og:url" content="https://emanuelluchale541-cell.github.io/xpress-angola/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85">
+<meta property="og:image:alt" content="Imóvel moderno apresentado pela XPRESS ANGOLA">
+
+<!-- TWITTER / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="XPRESS ANGOLA | Mobilidade & Conforto">
+<meta name="twitter:description" content="Compra e venda de viaturas, imóveis e serviços em Luanda.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
+<!-- DADOS ESTRUTURADOS DA EMPRESA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "XPRESS ANGOLA",
+  "url": "https://emanuelluchale541-cell.github.io/xpress-angola/",
+  "description": "Empresa especializada em intermediação e vendas nos sectores automóvel e imobiliário em Luanda, Angola.",
+  "telephone": [
+    "+244938620208",
+    "+244923115887",
+    "+244951603355"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Condomínio Girassol, Rua das Acácias",
+    "addressLocality": "Luanda",
+    "addressCountry": "AO"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Luanda"
+  }
+}
+</script>
+
 <style>
 :root {
-  --azul: #081629;
-  --azul2: #102744;
-  --vermelho: #d71935;
-  --branco: #ffffff;
-  --cinza: #aab5c4;
-  --fundo: #f4f6f9;
+  --azul:#081629;
+  --azul2:#102744;
+  --vermelho:#d71935;
+  --branco:#fff;
+  --cinza:#aab5c4;
+  --fundo:#f4f6f9;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
 }
 
 body {
-  font-family: 'Inter', sans-serif;
-  background: var(--fundo);
-  color: #182334;
-  overflow-x: hidden;
+  font-family:'Inter',sans-serif;
+  background:var(--fundo);
+  color:#182334;
+  overflow-x:hidden;
 }
 
 a {
-  text-decoration: none;
-  color: inherit;
+  text-decoration:none;
+  color:inherit;
 }
 
-button, input, textarea, select {
-  font-family: inherit;
+button,input,textarea,select {
+  font-family:inherit;
 }
-
-/* HEADER */
 
 header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1000;
-  background: rgba(8,22,41,.96);
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid rgba(255,255,255,.08);
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:1000;
+  background:rgba(8,22,41,.96);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid rgba(255,255,255,.08);
 }
 
 .navbar {
-  max-width: 1200px;
-  margin: auto;
-  padding: 17px 5%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  max-width:1200px;
+  margin:auto;
+  padding:17px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
 }
 
 .logo {
-  color: white;
-  font-size: 25px;
-  font-weight: 900;
-  letter-spacing: 2px;
+  color:white;
+  font-size:25px;
+  font-weight:900;
+  letter-spacing:2px;
 }
 
 .logo span {
-  color: var(--vermelho);
+  color:var(--vermelho);
 }
 
 .logo small {
-  display: block;
-  font-size: 9px;
-  letter-spacing: 4px;
-  color: #bdc9d8;
-  margin-top: 3px;
+  display:block;
+  font-size:9px;
+  letter-spacing:4px;
+  color:#bdc9d8;
+  margin-top:3px;
 }
 
 .nav-links {
-  display: flex;
-  align-items: center;
-  gap: 27px;
+  display:flex;
+  align-items:center;
+  gap:27px;
 }
 
 .nav-links a {
-  color: #e2e9f2;
-  font-size: 12px;
-  font-weight: 600;
-  transition: .3s;
+  color:#e2e9f2;
+  font-size:12px;
+  font-weight:600;
+  transition:.3s;
 }
 
 .nav-links a:hover {
-  color: #ff435b;
+  color:#ff435b;
 }
 
 .nav-contact {
-  background: var(--vermelho);
-  color: white !important;
-  padding: 12px 19px;
-  border-radius: 5px;
+  background:var(--vermelho);
+  color:white!important;
+  padding:12px 19px;
+  border-radius:5px;
 }
 
 .menu-btn {
-  display: none;
-  color: white;
-  font-size: 27px;
-  background: none;
-  border: none;
-  cursor: pointer;
+  display:none;
+  color:white;
+  font-size:27px;
+  background:none;
+  border:none;
+  cursor:pointer;
 }
 
-/* HERO */
-
 .hero {
-  min-height: 720px;
-  padding: 170px 7% 100px;
-  display: flex;
-  align-items: center;
-  position: relative;
+  min-height:720px;
+  padding:170px 7% 100px;
+  display:flex;
+  align-items:center;
+  position:relative;
   background:
   linear-gradient(90deg,rgba(5,15,30,.96),rgba(5,15,30,.77),rgba(5,15,30,.35)),
   url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85')
   center/cover no-repeat;
-  color: white;
+  color:white;
 }
 
 .hero-content {
-  max-width: 780px;
-  position: relative;
-  z-index: 2;
+  max-width:780px;
+  position:relative;
+  z-index:2;
 }
 
 .tag {
-  display: inline-block;
-  padding: 10px 16px;
-  border-left: 3px solid var(--vermelho);
-  background: rgba(255,255,255,.1);
-  font-size: 11px;
-  letter-spacing: 3px;
-  font-weight: 700;
-  margin-bottom: 25px;
+  display:inline-block;
+  padding:10px 16px;
+  border-left:3px solid var(--vermelho);
+  background:rgba(255,255,255,.1);
+  font-size:11px;
+  letter-spacing:3px;
+  font-weight:700;
+  margin-bottom:25px;
 }
 
 .hero h1 {
-  font-size: clamp(42px,7vw,76px);
-  font-weight: 900;
-  line-height: 1.08;
-  margin-bottom: 22px;
+  font-size:clamp(42px,7vw,76px);
+  font-weight:900;
+  line-height:1.08;
+  margin-bottom:22px;
 }
 
 .hero h1 span {
-  color: #f02b46;
+  color:#f02b46;
 }
 
 .hero p {
-  max-width: 580px;
-  color: #d3dbe7;
-  line-height: 1.9;
-  font-size: 15px;
+  max-width:580px;
+  color:#d3dbe7;
+  line-height:1.9;
+  font-size:15px;
 }
 
 .hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-  margin-top: 35px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:35px;
 }
 
 .btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 16px 25px;
-  font-weight: 700;
-  font-size: 13px;
-  border-radius: 5px;
-  transition: .3s;
-  cursor: pointer;
-  border: none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px 25px;
+  font-weight:700;
+  font-size:13px;
+  border-radius:5px;
+  transition:.3s;
+  cursor:pointer;
+  border:none;
 }
 
 .btn-red {
-  background: var(--vermelho);
-  color: white;
+  background:var(--vermelho);
+  color:white;
 }
 
 .btn-red:hover {
-  background: #aa1028;
-  transform: translateY(-3px);
+  background:#aa1028;
+  transform:translateY(-3px);
 }
 
 .btn-outline {
-  border: 1px solid rgba(255,255,255,.6);
-  color: white;
+  border:1px solid rgba(255,255,255,.6);
+  color:white;
 }
 
 .btn-outline:hover {
-  background: white;
-  color: var(--azul);
+  background:white;
+  color:var(--azul);
 }
 
-/* GENERAL */
-
 section {
-  padding: 95px 7%;
+  padding:95px 7%;
 }
 
 .container {
-  max-width: 1200px;
-  margin: auto;
+  max-width:1200px;
+  margin:auto;
 }
 
 .section-title {
-  text-align: center;
-  margin-bottom: 55px;
+  text-align:center;
+  margin-bottom:55px;
 }
 
 .section-title span {
-  color: var(--vermelho);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 4px;
+  color:var(--vermelho);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:4px;
 }
 
 .section-title h2 {
-  font-size: clamp(28px,4vw,42px);
-  color: var(--azul);
-  margin-top: 14px;
-  font-weight: 900;
+  font-size:clamp(28px,4vw,42px);
+  color:var(--azul);
+  margin-top:14px;
+  font-weight:900;
 }
 
 .section-title p {
-  color: #758093;
-  margin-top: 15px;
-  font-size: 14px;
-  line-height: 1.8;
+  color:#758093;
+  margin-top:15px;
+  font-size:14px;
+  line-height:1.8;
 }
 
-/* ABOUT */
-
 .about {
-  background: white;
+  background:white;
 }
 
 .about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 60px;
-  align-items: center;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
 }
 
 .about-image {
-  height: 430px;
-  border-radius: 10px;
+  height:430px;
+  border-radius:10px;
   background:
   url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85')
   center/cover;
-  position: relative;
+  position:relative;
 }
 
 .about-badge {
-  position: absolute;
-  bottom: 25px;
-  left: 25px;
-  background: var(--vermelho);
-  color: white;
-  padding: 20px;
-  font-size: 13px;
-  font-weight: 800;
+  position:absolute;
+  bottom:25px;
+  left:25px;
+  background:var(--vermelho);
+  color:white;
+  padding:20px;
+  font-size:13px;
+  font-weight:800;
 }
 
 .about-text h2 {
-  color: var(--azul);
-  font-size: 35px;
-  margin-bottom: 22px;
-  font-weight: 900;
+  color:var(--azul);
+  font-size:35px;
+  margin-bottom:22px;
+  font-weight:900;
 }
 
 .about-text p {
-  color: #667386;
-  line-height: 1.9;
-  font-size: 14px;
-  margin-bottom: 18px;
+  color:#667386;
+  line-height:1.9;
+  font-size:14px;
+  margin-bottom:18px;
 }
 
 .check {
-  display: flex;
-  gap: 12px;
-  margin: 18px 0;
-  font-size: 13px;
-  font-weight: 600;
+  display:flex;
+  gap:12px;
+  margin:18px 0;
+  font-size:13px;
+  font-weight:600;
 }
 
 .check span {
-  color: var(--vermelho);
-  font-size: 19px;
+  color:var(--vermelho);
+  font-size:19px;
 }
 
-/* SERVICES */
-
 .services {
-  background: var(--azul);
-  color: white;
+  background:var(--azul);
+  color:white;
 }
 
 .services .section-title h2 {
-  color: white;
+  color:white;
 }
 
 .services .section-title p {
-  color: #b3c0d0;
+  color:#b3c0d0;
 }
 
 .service-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 25px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
 }
 
 .service-card {
-  background: #102744;
-  padding: 35px;
-  border: 1px solid rgba(255,255,255,.08);
-  border-radius: 9px;
-  transition: .3s;
+  background:#102744;
+  padding:35px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:9px;
+  transition:.3s;
 }
 
 .service-card:hover {
-  transform: translateY(-8px);
-  border-color: var(--vermelho);
+  transform:translateY(-8px);
+  border-color:var(--vermelho);
 }
 
 .service-icon {
-  width: 55px;
-  height: 55px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--vermelho);
-  font-size: 25px;
-  border-radius: 8px;
-  margin-bottom: 24px;
+  width:55px;
+  height:55px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--vermelho);
+  font-size:25px;
+  border-radius:8px;
+  margin-bottom:24px;
 }
 
 .service-card h3 {
-  font-size: 22px;
-  margin-bottom: 22px;
+  font-size:22px;
+  margin-bottom:22px;
 }
 
 .service-card ul {
-  list-style: none;
+  list-style:none;
 }
 
 .service-card li {
-  color: #c0ccda;
-  font-size: 13px;
-  margin: 16px 0;
-  display: flex;
-  gap: 10px;
+  color:#c0ccda;
+  font-size:13px;
+  margin:16px 0;
+  display:flex;
+  gap:10px;
 }
 
 .service-card li::before {
-  content: "✓";
-  color: #ff4059;
-  font-weight: 900;
+  content:"✓";
+  color:#ff4059;
+  font-weight:900;
 }
 
-/* GALLERY */
-
 .gallery {
-  background: white;
+  background:white;
 }
 
 .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
 }
 
 .gallery-item {
-  position: relative;
-  height: 280px;
-  overflow: hidden;
-  border-radius: 8px;
-  background: #ddd;
+  position:relative;
+  height:280px;
+  overflow:hidden;
+  border-radius:8px;
+  background:#ddd;
 }
 
 .gallery-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: .5s;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.5s;
 }
 
 .gallery-item:hover img {
-  transform: scale(1.09);
+  transform:scale(1.09);
 }
 
 .gallery-caption {
-  position: absolute;
-  bottom: 0;
-  width: 100%;
-  padding: 35px 20px 20px;
-  color: white;
-  background: linear-gradient(transparent,rgba(0,0,0,.85));
+  position:absolute;
+  bottom:0;
+  width:100%;
+  padding:35px 20px 20px;
+  color:white;
+  background:linear-gradient(transparent,rgba(0,0,0,.85));
 }
 
 .gallery-caption h3 {
-  font-size: 17px;
+  font-size:17px;
 }
 
-/* ADVANTAGES */
-
 .advantages {
-  background: #eef1f6;
+  background:#eef1f6;
 }
 
 .advantages-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
 }
 
 .advantage {
-  padding: 30px 22px;
-  background: white;
-  border-radius: 8px;
-  text-align: center;
+  padding:30px 22px;
+  background:white;
+  border-radius:8px;
+  text-align:center;
 }
 
 .advantage strong {
-  display: block;
-  font-size: 17px;
-  color: var(--azul);
-  margin: 15px 0 10px;
+  display:block;
+  font-size:17px;
+  color:var(--azul);
+  margin:15px 0 10px;
 }
 
 .advantage p {
-  color: #788396;
-  font-size: 13px;
-  line-height: 1.7;
+  color:#788396;
+  font-size:13px;
+  line-height:1.7;
 }
 
 .advantage-icon {
-  font-size: 35px;
+  font-size:35px;
 }
 
-/* CONTACT */
-
 .contact {
-  background: white;
+  background:white;
 }
 
 .contact-grid {
-  display: grid;
-  grid-template-columns: .9fr 1.1fr;
-  gap: 45px;
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:45px;
 }
 
 .contact-info {
-  background: var(--azul);
-  color: white;
-  padding: 40px;
-  border-radius: 9px;
+  background:var(--azul);
+  color:white;
+  padding:40px;
+  border-radius:9px;
 }
 
 .contact-info h2 {
-  font-size: 28px;
-  margin-bottom: 18px;
+  font-size:28px;
+  margin-bottom:18px;
 }
 
 .contact-info p {
-  color: #bdc9d8;
-  font-size: 13px;
-  line-height: 1.8;
-  margin-bottom: 30px;
+  color:#bdc9d8;
+  font-size:13px;
+  line-height:1.8;
+  margin-bottom:30px;
 }
 
 .contact-detail {
-  margin: 23px 0;
-  font-size: 13px;
-  line-height: 1.8;
-  color: #e3eaf3;
+  margin:23px 0;
+  font-size:13px;
+  line-height:1.8;
+  color:#e3eaf3;
 }
 
 .contact-detail strong {
-  display: block;
-  color: white;
-  margin-bottom: 5px;
+  display:block;
+  color:white;
+  margin-bottom:5px;
 }
 
 .contact-form {
-  padding: 35px;
-  background: #f5f7fa;
-  border-radius: 9px;
+  padding:35px;
+  background:#f5f7fa;
+  border-radius:9px;
 }
 
 .contact-form h3 {
-  font-size: 24px;
-  color: var(--azul);
-  margin-bottom: 25px;
+  font-size:24px;
+  color:var(--azul);
+  margin-bottom:25px;
 }
 
 .contact-form input,
 .contact-form select,
 .contact-form textarea {
-  width: 100%;
-  padding: 15px;
-  margin-bottom: 15px;
-  border: 1px solid #dce1e9;
-  border-radius: 5px;
-  outline: none;
-  background: white;
-  font-size: 13px;
+  width:100%;
+  padding:15px;
+  margin-bottom:15px;
+  border:1px solid #dce1e9;
+  border-radius:5px;
+  outline:none;
+  background:white;
+  font-size:13px;
 }
 
 .contact-form input:focus,
 .contact-form select:focus,
 .contact-form textarea:focus {
-  border-color: var(--vermelho);
+  border-color:var(--vermelho);
 }
 
 .contact-form textarea {
-  min-height: 120px;
-  resize: vertical;
+  min-height:120px;
+  resize:vertical;
 }
 
-/* FOOTER */
-
 footer {
-  background: #050e1b;
-  color: white;
-  padding: 55px 7% 25px;
+  background:#050e1b;
+  color:white;
+  padding:55px 7% 25px;
 }
 
 .footer-content {
-  max-width: 1200px;
-  margin: auto;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 35px;
-  padding-bottom: 35px;
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:35px;
+  padding-bottom:35px;
 }
 
 .footer-content p {
-  color: #aab7c8;
-  font-size: 13px;
-  line-height: 1.8;
-  max-width: 330px;
-  margin-top: 15px;
+  color:#aab7c8;
+  font-size:13px;
+  line-height:1.8;
+  max-width:330px;
+  margin-top:15px;
 }
 
 .footer-links h3 {
-  font-size: 15px;
-  margin-bottom: 18px;
+  font-size:15px;
+  margin-bottom:18px;
 }
 
 .footer-links a {
-  display: block;
-  color: #aab7c8;
-  font-size: 13px;
-  margin: 12px 0;
+  display:block;
+  color:#aab7c8;
+  font-size:13px;
+  margin:12px 0;
 }
 
 .footer-links a:hover {
-  color: #ff4059;
+  color:#ff4059;
 }
 
 .copyright {
-  border-top: 1px solid #263448;
-  padding-top: 22px;
-  text-align: center;
-  color: #8491a3;
-  font-size: 11px;
+  border-top:1px solid #263448;
+  padding-top:22px;
+  text-align:center;
+  color:#8491a3;
+  font-size:11px;
 }
 
-/* WHATSAPP */
-
 .whatsapp-float {
-  position: fixed;
-  bottom: 23px;
-  right: 20px;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: #20c968;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-size: 27px;
-  z-index: 999;
-  box-shadow: 0 5px 25px rgba(0,0,0,.25);
-  transition: .3s;
+  position:fixed;
+  bottom:23px;
+  right:20px;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  background:#20c968;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size:27px;
+  z-index:999;
+  box-shadow:0 5px 25px rgba(0,0,0,.25);
+  transition:.3s;
 }
 
 .whatsapp-float:hover {
-  transform: scale(1.1);
+  transform:scale(1.1);
 }
 
-/* ANIMATIONS */
-
 .reveal {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: .8s ease;
+  opacity:0;
+  transform:translateY(30px);
+  transition:.8s ease;
 }
 
 .reveal.active {
-  opacity: 1;
-  transform: translateY(0);
+  opacity:1;
+  transform:translateY(0);
 }
 
-/* MOBILE */
-
 @media(max-width:850px) {
-
   .menu-btn {
-    display: block;
+    display:block;
   }
 
   .nav-links {
-    position: absolute;
-    top: 72px;
-    left: 0;
-    width: 100%;
-    background: var(--azul);
-    display: none;
-    flex-direction: column;
-    padding: 25px;
-    gap: 25px;
+    position:absolute;
+    top:72px;
+    left:0;
+    width:100%;
+    background:var(--azul);
+    display:none;
+    flex-direction:column;
+    padding:25px;
+    gap:25px;
   }
 
   .nav-links.show {
-    display: flex;
+    display:flex;
   }
 
   .hero {
-    min-height: 680px;
-    padding: 145px 7% 80px;
-    background-position: center;
+    min-height:680px;
+    padding:145px 7% 80px;
+    background-position:center;
   }
 
   .about-grid,
   .contact-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 
   .service-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 
   .gallery-grid {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns:repeat(2,1fr);
   }
 
   .advantages-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 }
 
 @media(max-width:520px) {
-
   section {
-    padding: 70px 6%;
+    padding:70px 6%;
   }
 
   .hero h1 {
-    font-size: 43px;
+    font-size:43px;
   }
 
   .hero p {
-    font-size: 13px;
+    font-size:13px;
   }
 
   .hero-buttons {
-    flex-direction: column;
-    align-items: stretch;
+    flex-direction:column;
+    align-items:stretch;
   }
 
   .gallery-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 
   .gallery-item {
-    height: 250px;
+    height:250px;
   }
 
   .about-image {
-    height: 300px;
+    height:300px;
   }
 
   .contact-info,
   .contact-form {
-    padding: 25px;
+    padding:25px;
   }
 
   .footer-content {
-    flex-direction: column;
+    flex-direction:column;
   }
 }
 
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    animation:none!important;
+    transition:none!important;
+  }
+
+  .reveal {
+    opacity:1;
+    transform:none;
+  }
+}
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
-
 <header>
 <nav class="navbar">
 
-<a href="#inicio" class="logo">
+<a href="#inicio" class="logo" aria-label="XPRESS ANGOLA - Início">
 XPRESS<span>.</span>
 <small>ANGOLA · MOBILIDADE & CONFORTO</small>
 </a>
 
-<button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menu">☰</button>
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menu" aria-expanded="false" id="menuBtn">☰</button>
 
 <div class="nav-links" id="navLinks">
 <a href="#inicio" onclick="closeMenu()">Início</a>
@@ -740,10 +775,9 @@ XPRESS<span>.</span>
 </nav>
 </header>
 
-<!-- HERO -->
+<main>
 
 <section class="hero" id="inicio">
-
 <div class="hero-content">
 
 <div class="tag">XPRESS ANGOLA · EXCELÊNCIA E CONFIANÇA</div>
@@ -759,23 +793,14 @@ Somos especializados em intermediação e vendas nos sectores automóvel e imobi
 </p>
 
 <div class="hero-buttons">
-
-<a href="#servicos" class="btn btn-red">
-Conheça os nossos serviços
-</a>
-
-<a href="#contactos" class="btn btn-outline">
-Fale connosco
-</a>
-
+<a href="#servicos" class="btn btn-red">Conheça os nossos serviços</a>
+<a href="#contactos" class="btn btn-outline">Fale connosco</a>
 </div>
+
 </div>
 </section>
 
-<!-- SOBRE -->
-
 <section class="about" id="sobre">
-
 <div class="container about-grid">
 
 <div class="about-image reveal">
@@ -801,30 +826,16 @@ A XPRESS ANGOLA é um grupo especializado em intermediação e vendas, actuando 
 Combinamos profissionalismo, transparência e tecnologia, procurando garantir que cada transação seja realizada com segurança, rapidez e eficiência.
 </p>
 
-<div class="check">
-<span>✓</span> Compradores qualificados.
-</div>
-
-<div class="check">
-<span>✓</span> Venda segura e transparente.
-</div>
-
-<div class="check">
-<span>✓</span> Atendimento profissional.
-</div>
-
-<div class="check">
-<span>✓</span> Processo rápido e eficiente.
-</div>
+<div class="check"><span>✓</span> Compradores qualificados.</div>
+<div class="check"><span>✓</span> Venda segura e transparente.</div>
+<div class="check"><span>✓</span> Atendimento profissional.</div>
+<div class="check"><span>✓</span> Processo rápido e eficiente.</div>
 
 </div>
 </div>
 </section>
 
-<!-- SERVIÇOS -->
-
 <section class="services" id="servicos">
-
 <div class="container">
 
 <div class="section-title">
@@ -836,9 +847,7 @@ Combinamos profissionalismo, transparência e tecnologia, procurando garantir qu
 <div class="service-grid">
 
 <div class="service-card reveal">
-
 <div class="service-icon">🚘</div>
-
 <h3>Serviços Automóveis</h3>
 
 <ul>
@@ -854,13 +863,10 @@ Combinamos profissionalismo, transparência e tecnologia, procurando garantir qu
 class="btn btn-red" target="_blank" rel="noopener">
 Solicitar informações
 </a>
-
 </div>
 
 <div class="service-card reveal">
-
 <div class="service-icon">🏡</div>
-
 <h3>Serviços Imobiliários</h3>
 
 <ul>
@@ -875,17 +881,13 @@ Solicitar informações
 class="btn btn-red" target="_blank" rel="noopener">
 Solicitar informações
 </a>
-
 </div>
 
 </div>
 </div>
 </section>
 
-<!-- GALERIA -->
-
 <section class="gallery" id="galeria">
-
 <div class="container">
 
 <div class="section-title">
@@ -897,55 +899,40 @@ Solicitar informações
 <div class="gallery-grid">
 
 <div class="gallery-item reveal">
-<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85" alt="Viatura automóvel">
-<div class="gallery-caption">
-<h3>Compra e venda de viaturas</h3>
-</div>
+<img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85" alt="Viatura automóvel">
+<div class="gallery-caption"><h3>Compra e venda de viaturas</h3></div>
 </div>
 
 <div class="gallery-item reveal">
-<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Vivenda moderna">
-<div class="gallery-caption">
-<h3>Vivendas</h3>
-</div>
+<img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Vivenda moderna">
+<div class="gallery-caption"><h3>Vivendas</h3></div>
 </div>
 
 <div class="gallery-item reveal">
-<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85" alt="Automóvel">
-<div class="gallery-caption">
-<h3>Serviços automóveis</h3>
-</div>
+<img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85" alt="Automóvel">
+<div class="gallery-caption"><h3>Serviços automóveis</h3></div>
 </div>
 
 <div class="gallery-item reveal">
-<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Interior de imóvel">
-<div class="gallery-caption">
-<h3>Imóveis modernos</h3>
-</div>
+<img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Interior de imóvel">
+<div class="gallery-caption"><h3>Imóveis modernos</h3></div>
 </div>
 
 <div class="gallery-item reveal">
-<img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=900&q=85" alt="Viatura de luxo">
-<div class="gallery-caption">
-<h3>Oportunidades automóveis</h3>
-</div>
+<img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=900&q=85" alt="Viatura de luxo">
+<div class="gallery-caption"><h3>Oportunidades automóveis</h3></div>
 </div>
 
 <div class="gallery-item reveal">
-<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Casa moderna">
-<div class="gallery-caption">
-<h3>Conforto imobiliário</h3>
-</div>
+<img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Casa moderna">
+<div class="gallery-caption"><h3>Conforto imobiliário</h3></div>
 </div>
 
 </div>
 </div>
 </section>
 
-<!-- VANTAGENS -->
-
 <section class="advantages">
-
 <div class="container">
 
 <div class="section-title">
@@ -978,10 +965,7 @@ Solicitar informações
 </div>
 </section>
 
-<!-- CONTACTOS -->
-
 <section class="contact" id="contactos">
-
 <div class="container">
 
 <div class="section-title">
@@ -993,7 +977,6 @@ Solicitar informações
 <div class="contact-grid">
 
 <div class="contact-info">
-
 <h2>XPRESS ANGOLA</h2>
 
 <p>
@@ -1022,19 +1005,20 @@ Rua das Acácias.
 class="btn btn-red" target="_blank" rel="noopener">
 Contactar pelo WhatsApp
 </a>
-
 </div>
 
 <div class="contact-form">
-
 <h3>Solicitar informações</h3>
 
 <form id="contactForm">
 
-<input type="text" id="nome" placeholder="O seu nome" required>
+<label for="nome" class="sr-only">O seu nome</label>
+<input type="text" id="nome" placeholder="O seu nome" autocomplete="name" required>
 
-<input type="tel" id="telefone" placeholder="O seu número de telefone" required>
+<label for="telefone" class="sr-only">O seu número de telefone</label>
+<input type="tel" id="telefone" placeholder="O seu número de telefone" autocomplete="tel" required>
 
+<label for="assunto" class="sr-only">Seleccione um serviço</label>
 <select id="assunto" required>
 <option value="">Seleccione um serviço</option>
 <option>Compra e venda de viaturas</option>
@@ -1045,6 +1029,7 @@ Contactar pelo WhatsApp
 <option>Outras informações</option>
 </select>
 
+<label for="mensagem" class="sr-only">A sua mensagem</label>
 <textarea id="mensagem" placeholder="Escreva a sua mensagem..." required></textarea>
 
 <button type="submit" class="btn btn-red" style="width:100%">
@@ -1052,17 +1037,15 @@ Enviar pedido pelo WhatsApp →
 </button>
 
 </form>
-
 </div>
 
 </div>
 </div>
 </section>
 
-<!-- FOOTER -->
+</main>
 
 <footer>
-
 <div class="footer-content">
 
 <div>
@@ -1096,10 +1079,7 @@ Especialistas em intermediação e vendas nos sectores automóvel e imobiliário
 <div class="copyright">
 © <span id="ano"></span> XPRESS ANGOLA. Todos os direitos reservados.
 </div>
-
 </footer>
-
-<!-- WHATSAPP FLUTUANTE -->
 
 <a href="https://wa.me/244938620208"
 class="whatsapp-float"
@@ -1110,21 +1090,24 @@ aria-label="Contactar XPRESS ANGOLA pelo WhatsApp">
 </a>
 
 <script>
-
-// MENU MOBILE
-
 function toggleMenu() {
-  document.getElementById("navLinks").classList.toggle("show");
+  const menu = document.getElementById("navLinks");
+  const botao = document.getElementById("menuBtn");
+
+  menu.classList.toggle("show");
+  botao.setAttribute(
+    "aria-expanded",
+    menu.classList.contains("show")
+  );
 }
 
 function closeMenu() {
   document.getElementById("navLinks").classList.remove("show");
+  document.getElementById("menuBtn").setAttribute("aria-expanded","false");
 }
 
 // FORMULÁRIO WHATSAPP
-
-document.getElementById("contactForm").addEventListener("submit", function(e) {
-
+document.getElementById("contactForm").addEventListener("submit",function(e) {
   e.preventDefault();
 
   const nome = document.getElementById("nome").value.trim();
@@ -1147,33 +1130,46 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
 
   const url = "https://wa.me/244938620208?text=" + encodeURIComponent(texto);
 
-  window.open(url, "_blank");
-
+  window.open(url,"_blank","noopener");
 });
 
-// ANIMAÇÕES AO DESCER A PÁGINA
+// ANIMAÇÕES
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+        observer.unobserve(entry.target);
+      }
+    });
+  },{threshold:0.12});
 
-const observer = new IntersectionObserver((entries) => {
-
-  entries.forEach(entry => {
-
-    if (entry.isIntersecting) {
-      entry.target.classList.add("active");
-    }
-
+  document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
   });
-
-}, { threshold: 0.12 });
-
-document.querySelectorAll(".reveal").forEach(element => {
-  observer.observe(element);
-});
+} else {
+  document.querySelectorAll(".reveal").forEach(element => {
+    element.classList.add("active");
+  });
+}
 
 // ANO AUTOMÁTICO
-
 document.getElementById("ano").textContent = new Date().getFullYear();
-
 </script>
+
+<style>
+.sr-only {
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0;
+}
+</style>
 
 </body>
 </html>
