@@ -413,6 +413,67 @@ section{
     font-size:17px;
 }
 
+/* ANÚNCIOS DE VIATURAS */
+
+.vehicle-listings{
+    background:#f4f6f9;
+}
+
+.vehicle-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.vehicle-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(8,22,41,.08);
+    transition:.3s ease;
+}
+
+.vehicle-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(8,22,41,.14);
+}
+
+.vehicle-card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    background:#e5e8ed;
+}
+
+.vehicle-info{
+    padding:23px;
+}
+
+.vehicle-info h3{
+    color:#081629;
+    font-size:19px;
+    font-weight:800;
+    margin-bottom:12px;
+}
+
+.vehicle-price{
+    color:#d71935;
+    font-size:21px;
+    font-weight:900;
+    margin-bottom:12px;
+}
+
+.vehicle-info p{
+    color:#718096;
+    font-size:13px;
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+.vehicle-info .btn{
+    width:100%;
+}
+
 /* O NOSSO COMPROMISSO - DESIGN PREMIUM */
 
 .advantages{
@@ -708,6 +769,10 @@ footer{
         grid-template-columns:repeat(2,1fr);
     }
 
+    .vehicle-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
     .advantages-grid{
         grid-template-columns:1fr;
         max-width:550px;
@@ -748,6 +813,14 @@ footer{
     }
 
     .gallery-item{
+        height:250px;
+    }
+
+    .vehicle-grid{
+        grid-template-columns:1fr;
+    }
+
+    .vehicle-card img{
         height:250px;
     }
 
@@ -947,14 +1020,13 @@ Solicitar informações
 </div>
 
 <div class="gallery-item reveal">
-  <img loading="lazy"
-       src="imagens/SUV%20Vermelho%20num%20Jardim%20Tropical.png"
-       alt="SUV Vermelho"
-       onerror="this.onerror=null;this.src='https://placehold.co/800x500?text=Foto+SUV+Vermelho';">
-  <div class="gallery-caption"><h3>SUV Vermelho</h3>
-  </div>
-
+<img loading="lazy"
+src="imagens/SUV%20Vermelho%20num%20Jardim%20Tropical.png"
+alt="SUV Vermelho"
+onerror="this.onerror=null;this.src='https://placehold.co/800x500?text=Foto+SUV+Vermelho';">
+<div class="gallery-caption"><h3>SUV Vermelho</h3></div>
 </div>
+
 <div class="gallery-item reveal">
 <img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20na%20Rua%20Arborizada.png" alt="Sedan Kia Preto">
 <div class="gallery-caption"><h3>Sedan Kia Preto</h3></div>
@@ -973,6 +1045,171 @@ Solicitar informações
 <div class="gallery-item reveal">
 <img loading="lazy" src="imagens/Toyota%20Land%20Cruiser%20Branco%20ao%20Sol.png" alt="Toyota Land Cruiser Branco">
 <div class="gallery-caption"><h3>Toyota Land Cruiser Branco</h3></div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- VIATURAS DISPONÍVEIS -->
+
+<section class="vehicle-listings" id="viaturas">
+
+<div class="container">
+
+<div class="section-title">
+<span>OPORTUNIDADES XPRESS ANGOLA</span>
+<h2>Viaturas Disponíveis</h2>
+<p>
+Encontre a viatura que procura.
+Consulte os preços e fale directamente connosco pelo WhatsApp.
+</p>
+</div>
+
+<div class="vehicle-grid">
+
+<!-- KIA K7 1 -->
+
+<div class="vehicle-card reveal">
+<img loading="lazy"
+src="imagens/Sedan%20Kia%20Preto%20na%20Rua%20Arborizada.png"
+alt="Kia K7 preto">
+
+<div class="vehicle-info">
+<h3>Kia K7</h3>
+<div class="vehicle-price">15.500.000 Kz</div>
+<p>Viatura disponível para venda. Contacte-nos para mais informações.</p>
+<a href="https://wa.me/244938620208?text=Ola%20XPRESS%20ANGOLA%2C%20tenho%20interesse%20no%20Kia%20K7%20de%2015.500.000%20Kz."
+class="btn btn-red" target="_blank" rel="noopener">
+Consultar pelo WhatsApp
+</a>
+</div>
+</div>
+
+<!-- KIA K7 2 -->
+
+<div class="vehicle-card reveal">
+<img loading="lazy"
+src="imagens/Sedan%20Kia%20Preto%20num%20Jardim%20Tropical.png"
+alt="Kia K7 preto">
+
+<div class="vehicle-info">
+<h3>Kia K7</h3>
+<div class="vehicle-price">14.500.000 Kz</div>
+<p>Viatura disponível para venda. Contacte-nos para mais informações.</p>
+<a href="https://wa.me/244938620208?text=Ola%20XPRESS%20ANGOLA%2C%20tenho%20interesse%20no%20Kia%20K7%20de%2014.500.000%20Kz."
+class="btn btn-red" target="_blank" rel="noopener">
+Consultar pelo WhatsApp
+</a>
+</div>
+</div>
+
+<!-- TOYOTA LAND CRUISER -->
+
+<div class="vehicle-card reveal">
+<img loading="lazy"
+src="imagens/Toyota%20Land%20Cruiser%20Branco%20ao%20Sol.png"
+alt="Toyota Land Cruiser V8">
+
+<div class="vehicle-info">
+<h3>Toyota Land Cruiser V8</h3>
+<div class="vehicle-price">34.000.000 Kz</div>
+<p>Viatura disponível para venda. Contacte-nos para mais informações.</p>
+<a href="https://wa.me/244938620208?text=Ola%20XPRESS%20ANGOLA%2C%20tenho%20interesse%20no%20Toyota%20Land%20Cruiser%20V8."
+class="btn btn-red" target="_blank" rel="noopener">
+Consultar pelo WhatsApp
+</a>
+</div>
+</div>
+
+<!-- SUZUKI GRAND VITARA -->
+
+<div class="vehicle-card reveal">
+<img loading="lazy"
+src="imagens/SUV%20Vermelho%20num%20Jardim%20Tropical.png"
+alt="Suzuki Grand Vitara">
+
+<div class="vehicle-info">
+<h3>Suzuki Grand Vitara</h3>
+<div class="vehicle-price">11.500.000 Kz</div>
+<p>Viatura disponível para venda. Contacte-nos para mais informações.</p>
+<a href="https://wa.me/244938620208?text=Ola%20XPRESS%20ANGOLA%2C%20tenho%20interesse%20no%20Suzuki%20Grand%20Vitara."
+class="btn btn-red" target="_blank" rel="noopener">
+Consultar pelo WhatsApp
+</a>
+</div>
+</div>
+
+<!-- HYUNDAI i10 -->
+
+<div class="vehicle-card reveal">
+<img loading="lazy"
+src="imagens/Hyundai%20Vermelho%20na%20Entrada%20de%20Casa.png"
+alt="Hyundai i10 1.2">
+
+<div class="vehicle-info">
+<h3>Hyundai i10 1.2</h3>
+<div class="vehicle-price">4.800.000 Kz</div>
+<p>Viatura disponível para venda. Contacte-nos para mais informações.</p>
+<a href="https://wa.me/244938620208?text=Ola%20XPRESS%20ANGOLA%2C%20tenho%20interesse%20no%20Hyundai%20i10%201.2."
+class="btn btn-red" target="_blank" rel="noopener">
+Consultar pelo WhatsApp
+</a>
+</div>
+</div>
+
+<!-- HYUNDAI VENUS -->
+
+<div class="vehicle-card reveal">
+<img loading="lazy"
+src="imagens/SUV%20Hyundai%20Branco%20ao%20Sol.png"
+alt="Hyundai Venus">
+
+<div class="vehicle-info">
+<h3>Hyundai Venus</h3>
+<div class="vehicle-price">16.500.000 Kz</div>
+<p>Viatura disponível para venda. Contacte-nos para mais informações.</p>
+<a href="https://wa.me/244938620208?text=Ola%20XPRESS%20ANGOLA%2C%20tenho%20interesse%20no%20Hyundai%20Venus."
+class="btn btn-red" target="_blank" rel="noopener">
+Consultar pelo WhatsApp
+</a>
+</div>
+</div>
+
+<!-- TOYOTA HILUX -->
+
+<div class="vehicle-card reveal">
+<img loading="lazy"
+src="imagens/Toyota%20Hilux%20Prateada%20sob%20Sombra%20Arvoreada.png"
+alt="Toyota Hilux">
+
+<div class="vehicle-info">
+<h3>Toyota Hilux</h3>
+<div class="vehicle-price">16.999.000 Kz</div>
+<p>Viatura disponível para venda. Contacte-nos para mais informações.</p>
+<a href="https://wa.me/244938620208?text=Ola%20XPRESS%20ANGOLA%2C%20tenho%20interesse%20na%20Toyota%20Hilux."
+class="btn btn-red" target="_blank" rel="noopener">
+Consultar pelo WhatsApp
+</a>
+</div>
+</div>
+
+<!-- MITSUBISHI PAJERO -->
+
+<div class="vehicle-card reveal">
+<img loading="lazy"
+src="imagens/Mitsubishi%20Pajero%20sob%20c%C3%A9u%20azul%20e%20flores.png"
+alt="Mitsubishi Pajero">
+
+<div class="vehicle-info">
+<h3>Mitsubishi Pajero Full Option</h3>
+<div class="vehicle-price">13.999.000 Kz</div>
+<p>Viatura disponível para venda. Contacte-nos para mais informações.</p>
+<a href="https://wa.me/244938620208?text=Ola%20XPRESS%20ANGOLA%2C%20tenho%20interesse%20na%20Mitsubishi%20Pajero%20Full%20Option."
+class="btn btn-red" target="_blank" rel="noopener">
+Consultar pelo WhatsApp
+</a>
+</div>
 </div>
 
 </div>
@@ -1003,57 +1240,39 @@ em negócios de confiança.
 <div class="advantages-grid">
 
 <div class="advantage reveal">
-
 <span class="advantage-number">01</span>
-
 <div class="advantage-icon">🤝</div>
-
 <strong>Confiança e Transparência</strong>
-
 <p>
 Trabalhamos com clareza e responsabilidade,
 valorizando cada cliente e cada negociação
 nos sectores automóvel e imobiliário.
 </p>
-
 <div class="advantage-line"></div>
-
 </div>
 
 <div class="advantage reveal">
-
 <span class="advantage-number">02</span>
-
 <div class="advantage-icon">⚡</div>
-
 <strong>Eficiência e Agilidade</strong>
-
 <p>
 Procuramos soluções práticas e um atendimento
 organizado para tornar cada processo mais
 simples e eficiente.
 </p>
-
 <div class="advantage-line"></div>
-
 </div>
 
 <div class="advantage reveal">
-
 <span class="advantage-number">03</span>
-
 <div class="advantage-icon">🛡️</div>
-
 <strong>Profissionalismo</strong>
-
 <p>
 Dedicamo-nos a oferecer um acompanhamento
 atencioso, com seriedade e compromisso
 em todas as etapas do negócio.
 </p>
-
 <div class="advantage-line"></div>
-
 </div>
 
 </div>
