@@ -15,19 +15,19 @@
 <meta property="og:description" content="Viaturas, serviços automóveis, vivendas e terrenos. Descubra as oportunidades da XPRESS ANGOLA em Luanda.">
 <meta property="og:url" content="https://emanuelluchale541-cell.github.io/xpress-angola/">
 <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
 <style>
 :root{--azul:#081629;--vermelho:#d71935;--fundo:#f4f6f9;}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
-body{font-family:'Inter',sans-serif;background:var(--fundo);color:#182334;overflow-x:hidden;}
+html,body{overflow-x:hidden;width:100%;}
+body{font-family:'Inter',sans-serif;background:var(--fundo);color:#182334;}
 a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
 header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(8,22,41,.96);border-bottom:1px solid rgba(255,255,255,.08);}
 .navbar{max-width:1200px;margin:auto;padding:17px 5%;display:flex;align-items:center;justify-content:space-between;}
-.logo{color:white;font-size:25px;font-weight:900;letter-spacing:2px;}
+.logo{color:white;font-size:25px;font-weight:900;letter-spacing:2px;line-height:1;}
 .logo span{color:var(--vermelho);}
 .logo small{display:block;font-size:9px;letter-spacing:4px;color:#bdc9d8;margin-top:3px;}
 .nav-links{display:flex;align-items:center;gap:27px;}
@@ -41,355 +41,117 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(8,22,
 .hero h1 span{color:#f02b46;}
 .hero p{max-width:580px;color:#d3dbe7;line-height:1.9;font-size:15px;}
 .hero-buttons{display:flex;flex-wrap:wrap;gap:15px;margin-top:35px;}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 25px;font-weight:700;font-size:13px;border-radius:5px;cursor:pointer;border:none;}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 25px;font-weight:700;font-size:13px;border-radius:5px;cursor:pointer;border:none;text-align:center;}
 .btn-red{background:var(--vermelho);color:white;}
-.btn-outline{border:1px solid rgba(255,255,255,.6);color:white;}
+.btn-outline{border:1px solid rgba(255,255,255,.6);color:white;background:transparent;}
 section{padding:95px 7%;}
-.container{max-width:1200px;margin:auto;}
-.section-title{text-align:center;margin-bottom:55px;}
+.container{max-width:1200px;margin:auto;width:100%;}
+.section-title{text-align:center;margin-bottom:55px;max-width:750px;margin-left:auto;margin-right:auto;}
 .section-title span{color:var(--vermelho);font-size:11px;font-weight:800;letter-spacing:4px;}
-.section-title h2{font-size:clamp(28px,4vw,42px);color:var(--azul);margin-top:14px;font-weight:900;}
-.section-title p{color:#758093;margin-top:15px;font-size:14px;}
+.section-title h2{font-size:clamp(28px,4vw,42px);color:var(--azul);margin-top:14px;font-weight:900;line-height:1.2;}
+.section-title p{color:#758093;margin-top:15px;font-size:14px;line-height:1.7;}
 .about{background:white;}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
-.about-image{height:430px;border-radius:10px;background:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative;}
-.about-badge{position:absolute;bottom:25px;left:25px;background:var(--vermelho);color:white;padding:20px;font-size:13px;font-weight:800;}
-.about-text h2{color:var(--azul);font-size:35px;margin-bottom:22px;font-weight:900;}
+.about-image{height:430px;border-radius:10px;background:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative;overflow:hidden;}
+.about-badge{position:absolute;bottom:25px;left:25px;background:var(--vermelho);color:white;padding:20px;font-size:13px;font-weight:800;line-height:1.4;border-radius:6px;}
+.about-text h2{color:var(--azul);font-size:35px;margin-bottom:22px;font-weight:900;line-height:1.25;}
 .about-text p{color:#667386;line-height:1.9;font-size:14px;margin-bottom:18px;}
-.check{display:flex;gap:12px;margin:18px 0;font-size:13px;font-weight:600;}
-.check span{color:var(--vermelho);font-size:19px;}
+.check{display:flex;gap:12px;margin:18px 0;font-size:13px;font-weight:600;align-items:flex-start;}
+.check span{color:var(--vermelho);font-size:19px;line-height:1;}
 .services{background:var(--azul);color:white;}
 .services .section-title h2{color:white;}
 .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;}
 .service-card{background:#102744;padding:35px;border:1px solid rgba(255,255,255,.08);border-radius:9px;}
 .service-icon{width:55px;height:55px;display:flex;align-items:center;justify-content:center;background:var(--vermelho);font-size:25px;border-radius:8px;margin-bottom:24px;}
 .service-card h3{font-size:22px;margin-bottom:22px;}
-.service-card ul{list-style:none;}
-.service-card li{color:#c0ccda;font-size:13px;margin:16px 0;display:flex;gap:10px;}
-.service-card li::before{content:"✓";color:#ff4059;font-weight:900;}
+.service-card ul{list-style:none;margin-bottom:22px;}
+.service-card li{color:#c0ccda;font-size:13px;margin:16px 0;display:flex;gap:10px;line-height:1.5;}
+.service-card li::before{content:"✓";color:#ff4059;font-weight:900;flex-shrink:0;}
 .gallery{background:white;}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
 .gallery-item{position:relative;height:280px;overflow:hidden;border-radius:8px;background:#ddd;}
 .gallery-item img{width:100%;height:100%;object-fit:cover;}
-.gallery-caption{position:absolute;bottom:0;width:100%;padding:35px 20px 20px;color:white;background:linear-gradient(transparent,rgba(0,0,0,.85));}
+.gallery-caption{position:absolute;bottom:0;left:0;width:100%;padding:35px 20px 20px;color:white;background:linear-gradient(transparent,rgba(0,0,0,.85));}
+.gallery-caption h3{font-size:17px;}
 .advantages{background:#eef1f6;}
 .advantages-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
-.advantage{padding:30px 22px;background:white;border-radius:8px;text-align:center;}
+.advantage{padding:32px 22px;background:white;border-radius:10px;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,.04);}
+.advantage-icon{font-size:34px;line-height:1;}
 .advantage strong{display:block;font-size:17px;color:var(--azul);margin:15px 0 10px;}
-.advantage p{color:#788396;font-size:13px;line-height:1.7;}
+.advantage p{color:#788396;font-size:13.5px;line-height:1.7;max-width:280px;margin:0 auto;}
 .contact{background:white;}
-.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:start;}
 .contact-info{background:var(--azul);color:white;padding:40px;border-radius:9px;}
 .contact-info h2{font-size:28px;margin-bottom:18px;}
 .contact-info p{color:#bdc9d8;font-size:13px;line-height:1.8;margin-bottom:30px;}
-.contact-detail{margin:23px 0;font-size:13px;line-height:1.8;}
+.contact-detail{margin:23px 0;font-size:13px;line-height:1.8;word-break:break-word;}
 .contact-detail strong{display:block;color:white;margin-bottom:5px;}
 .contact-form{padding:35px;background:#f5f7fa;border-radius:9px;}
 .contact-form h3{font-size:24px;color:var(--azul);margin-bottom:25px;}
-.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:15px;margin-bottom:15px;border:1px solid #dce1e9;border-radius:5px;background:white;font-size:13px;}
-.contact-form textarea{min-height:120px;}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:15px;margin-bottom:15px;border:1px solid #dce1e9;border-radius:5px;background:white;font-size:13px;outline:none;}
+.contact-form textarea{min-height:120px;resize:vertical;}
 footer{background:#050e1b;color:white;padding:55px 7% 25px;}
 .footer-content{max-width:1200px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:35px;padding-bottom:35px;}
 .footer-content p{color:#aab7c8;font-size:13px;line-height:1.8;max-width:330px;margin-top:15px;}
 .footer-links h3{font-size:15px;margin-bottom:18px;}
 .footer-links a{display:block;color:#aab7c8;font-size:13px;margin:12px 0;}
 .copyright{border-top:1px solid #263448;padding-top:22px;text-align:center;color:#8491a3;font-size:11px;}
-.whatsapp-float{position:fixed;bottom:23px;right:20px;width:58px;height:58px;border-radius:50%;background:#20c968;display:flex;align-items:center;justify-content:center;color:white;font-size:27px;z-index:999;}
+.whatsapp-float{position:fixed;bottom:23px;right:20px;width:58px;height:58px;border-radius:50%;background:#20c968;display:flex;align-items:center;justify-content:center;color:white;font-size:27px;z-index:999;box-shadow:0 5px 20px rgba(0,0,0,.25);}
 .reveal{opacity:0;transform:translateY(30px);transition:.8s ease;}
 .reveal.active{opacity:1;transform:translateY(0);}
 @media(max-width:850px){
 .menu-btn{display:block;}
-.nav-links{position:absolute;top:72px;left:0;width:100%;background:var(--azul);display:none;flex-direction:column;padding:25px;gap:25px;}
+.nav-links{position:absolute;top:72px;left:0;width:100%;background:var(--azul);display:none;flex-direction:column;padding:25px;gap:25px;text-align:center;}
 .nav-links.show{display:flex;}
 .about-grid,.contact-grid{grid-template-columns:1fr;}
 .service-grid{grid-template-columns:1fr;}
 .gallery-grid{grid-template-columns:repeat(2,1fr);}
+.advantages-grid{grid-template-columns:1fr;}
 }
 @media(max-width:520px){
 section{padding:70px 6%;}
+.hero h1{font-size:40px;}
+.hero-buttons{flex-direction:column;align-items:stretch;}
+.hero-buttons .btn{width:100%;}
 .gallery-grid{grid-template-columns:1fr;}
 .gallery-item{height:250px;}
+.advantages-grid{grid-template-columns:1fr;gap:14px;}
+.advantage{padding:26px 18px;}
+.contact-info,.contact-form{padding:25px;}
+.footer-content{flex-direction:column;}
+.about-image{height:300px;}
 }
 </style>
 </head>
-
 <body>
-
-<header>
-<nav class="navbar">
-<a href="#inicio" class="logo">XPRESS<span>.</span><small>ANGOLA · MOBILIDADE & CONFORTO</small></a>
-<button class="menu-btn" onclick="toggleMenu()" id="menuBtn">☰</button>
-<div class="nav-links" id="navLinks">
-<a href="#inicio" onclick="closeMenu()">Início</a>
-<a href="#sobre" onclick="closeMenu()">Sobre nós</a>
-<a href="#servicos" onclick="closeMenu()">Serviços</a>
-<a href="#galeria" onclick="closeMenu()">Galeria</a>
-<a href="#contactos" class="nav-contact" onclick="closeMenu()">Contactar</a>
-</div>
-</nav>
-</header>
-
+<header><nav class="navbar"><a href="#inicio" class="logo">XPRESS<span>.</span><small>ANGOLA · MOBILIDADE & CONFORTO</small></a><button class="menu-btn" onclick="toggleMenu()" id="menuBtn">☰</button><div class="nav-links" id="navLinks"><a href="#inicio" onclick="closeMenu()">Início</a><a href="#sobre" onclick="closeMenu()">Sobre nós</a><a href="#servicos" onclick="closeMenu()">Serviços</a><a href="#galeria" onclick="closeMenu()">Galeria</a><a href="#contactos" class="nav-contact" onclick="closeMenu()">Contactar</a></div></nav></header>
 <main>
-
-<section class="hero" id="inicio">
-<div class="hero-content">
-<div class="tag">XPRESS ANGOLA · EXCELÊNCIA E CONFIANÇA</div>
-<h1>Mobilidade e<br><span>Conforto</span> para<br>o seu futuro.</h1>
-<p>Somos especializados em intermediação e vendas nos sectores automóvel e imobiliário. Ligamos pessoas às melhores oportunidades com profissionalismo, transparência e eficiência.</p>
-<div class="hero-buttons">
-<a href="#servicos" class="btn btn-red">Conheça os nossos serviços</a>
-<a href="#contactos" class="btn btn-outline">Fale connosco</a>
-</div>
-</div>
-</section>
-
-<section class="about" id="sobre">
-<div class="container about-grid">
-<div class="about-image reveal">
-<div class="about-badge">XPRESS ANGOLA<br>MOBILIDADE & CONFORTO</div>
-</div>
-<div class="about-text reveal">
-<div class="tag" style="color:#d71935;background:#f3f4f6">QUEM SOMOS</div>
-<h2>Mais do que negócios, construímos confiança.</h2>
-<p>A XPRESS ANGOLA é um grupo especializado em intermediação e vendas, actuando tanto no sector imobiliário como no automóvel.</p>
-<div class="check"><span>✓</span> Compradores qualificados.</div>
-<div class="check"><span>✓</span> Venda segura e transparente.</div>
-<div class="check"><span>✓</span> Atendimento profissional.</div>
-<div class="check"><span>✓</span> Processo rápido e eficiente.</div>
-</div>
-</div>
-</section>
-
-<section class="services" id="servicos">
-<div class="container">
-<div class="section-title">
-<span>O QUE FAZEMOS</span>
-<h2>Os nossos serviços</h2>
-<p>Soluções completas para as suas necessidades automóveis e imobiliárias.</p>
-</div>
-<div class="service-grid">
-<div class="service-card reveal">
-<div class="service-icon">🚘</div>
-<h3>Serviços Automóveis</h3>
-<ul>
-<li>Compra e venda de viaturas</li>
-<li>Aplicação de fumo a laser</li>
-<li>Lavagem do interior</li>
-<li>Venda de acessórios</li>
-<li>Electricidade automóvel</li>
-<li>Diagnóstico automóvel</li>
-</ul>
-<a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Solicitar informações</a>
-</div>
-<div class="service-card reveal">
-<div class="service-icon">🏡</div>
-<h3>Serviços Imobiliários</h3>
-<ul>
-<li>Compra e venda de vivendas</li>
-<li>Arrendamento de moradias</li>
-<li>Compra e venda de terrenos</li>
-<li>Intermediação imobiliária</li>
-<li>Acompanhamento de negócios</li>
-</ul>
-<a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Solicitar informações</a>
-</div>
-</div>
-</div>
-</section>
-
-<section class="gallery" id="galeria">
-<div class="container">
-<div class="section-title">
-<span>O NOSSO UNIVERSO</span>
-<h2>Mobilidade & Imobiliário</h2>
-<p>Conheça os sectores em que actuamos.</p>
-</div>
-
+<section class="hero" id="inicio"><div class="hero-content"><div class="tag">XPRESS ANGOLA · EXCELÊNCIA E CONFIANÇA</div><h1>Mobilidade e<br><span>Conforto</span> para<br>o seu futuro.</h1><p>Somos especializados em intermediação e vendas nos sectores automóvel e imobiliário. Ligamos pessoas às melhores oportunidades com profissionalismo, transparência e eficiência.</p><div class="hero-buttons"><a href="#servicos" class="btn btn-red">Conheça os nossos serviços</a><a href="#contactos" class="btn btn-outline">Fale connosco</a></div></div></section>
+<section class="about" id="sobre"><div class="container about-grid"><div class="about-image reveal"><div class="about-badge">XPRESS ANGOLA<br>MOBILIDADE & CONFORTO</div></div><div class="about-text reveal"><div class="tag" style="color:#d71935;background:#f3f4f6">QUEM SOMOS</div><h2>Mais do que negócios, construímos confiança.</h2><p>A XPRESS ANGOLA é um grupo especializado em intermediação e vendas, actuando tanto no sector imobiliário como no automóvel.</p><div class="check"><span>✓</span> Compradores qualificados.</div><div class="check"><span>✓</span> Venda segura e transparente.</div><div class="check"><span>✓</span> Atendimento profissional.</div><div class="check"><span>✓</span> Processo rápido e eficiente.</div></div></div></section>
+<section class="services" id="servicos"><div class="container"><div class="section-title"><span>O QUE FAZEMOS</span><h2>Os nossos serviços</h2><p>Soluções completas para as suas necessidades automóveis e imobiliárias.</p></div><div class="service-grid"><div class="service-card reveal"><div class="service-icon">🚘</div><h3>Serviços Automóveis</h3><ul><li>Compra e venda de viaturas</li><li>Aplicação de fumo a laser</li><li>Lavagem do interior</li><li>Venda de acessórios</li><li>Electricidade automóvel</li><li>Diagnóstico automóvel</li></ul><a href="https://wa.me/244938620208" class="btn btn-red" target="_blank" rel="noopener">Solicitar informações</a></div><div class="service-card reveal"><div class="service-icon">🏡</div><h3>Serviços Imobiliários</h3><ul><li>Compra e venda de vivendas</li><li>Arrendamento de moradias</li><li>Compra e venda de terrenos</li><li>Intermediação imobiliária</li><li>Acompanhamento de negócios</li></ul><a href="https://wa.me/244938620208" class="btn btn-red" target="_blank" rel="noopener">Solicitar informações</a></div></div></div></section>
+<section class="gallery" id="galeria"><div class="container"><div class="section-title"><span>O NOSSO UNIVERSO</span><h2>Mobilidade & Imobiliário</h2><p>Conheça os sectores em que actuamos.</p></div>
 <div class="gallery-grid">
-
-<div class="gallery-item reveal">
-<img loading="lazy" src="imagens/Hyundai%20Vermelho%20na%20Entrada%20de%20Casa.png" alt="Hyundai Vermelho">
-<div class="gallery-caption"><h3>Hyundai Vermelho</h3></div>
+<div class="gallery-item reveal"><img loading="lazy" src="imagens/Hyundai%20Vermelho%20na%20Entrada%20de%20Casa.png" alt="Hyundai Vermelho"><div class="gallery-caption"><h3>Hyundai Vermelho</h3></div></div>
+<div class="gallery-item reveal"><img loading="lazy" src="imagens/Mitsubishi%20Pajero%20sob%20c%C3%A9u%20azul%20e%20flores.png" alt="Mitsubishi Pajero"><div class="gallery-caption"><h3>Mitsubishi Pajero</h3></div></div>
+<div class="gallery-item reveal"><img loading="lazy" src="imagens/SUV%20Hyundai%20Branco%20ao%20Sol.png" alt="SUV Hyundai Branco"><div class="gallery-caption"><h3>SUV Hyundai Branco</h3></div></div>
+<div class="gallery-item reveal"><img loading="lazy" src="imagens/SUV%20Vermelho%20no%20Jardim%20Tropical.png" alt="SUV Vermelho"><div class="gallery-caption"><h3>SUV Vermelho</h3></div></div>
+<div class="gallery-item reveal"><img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20na%20Rua%20Arborizada.png" alt="Sedan Kia Preto"><div class="gallery-caption"><h3>Sedan Kia Preto</h3></div></div>
+<div class="gallery-item reveal"><img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20num%20Jardim%20Tropical.png" alt="Sedan Kia Preto"><div class="gallery-caption"><h3>Sedan Kia Preto</h3></div></div>
+<div class="gallery-item reveal"><img loading="lazy" src="imagens/Toyota%20Hilux%20Prateada%20sob%20Sombra%20Arvoreada.png" alt="Toyota Hilux Prateada"><div class="gallery-caption"><h3>Toyota Hilux Prateada</h3></div></div>
+<div class="gallery-item reveal"><img loading="lazy" src="imagens/Toyota%20Land%20Cruiser%20Branco%20ao%20Sol.png" alt="Toyota Land Cruiser Branco"><div class="gallery-caption"><h3>Toyota Land Cruiser Branco</h3></div></div>
 </div>
-
-<div class="gallery-item reveal">
-<img loading="lazy" src="imagens/Mitsubishi%20Pajero%20sob%20c%C3%A9u%20azul%20e%20flores.png" alt="Mitsubishi Pajero">
-<div class="gallery-caption"><h3>Mitsubishi Pajero</h3></div>
-</div>
-
-<div class="gallery-item reveal">
-<img loading="lazy" src="imagens/SUV%20Hyundai%20Branco%20ao%20Sol.png" alt="SUV Hyundai Branco">
-<div class="gallery-caption"><h3>SUV Hyundai Branco</h3></div>
-</div>
-
-<div class="gallery-item reveal">
-<img loading="lazy" src="imagens/SUV%20Vermelho%20num%20Jardim%20Tropical.png" alt="SUV Vermelho">
-<div class="gallery-caption"><h3>SUV Vermelho</h3></div>
-</div>
-
-<div class="gallery-item reveal">
-<img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20na%20Rua%20Arborizada.png" alt="Sedan Kia Preto">
-<div class="gallery-caption"><h3>Sedan Kia Preto</h3></div>
-</div>
-
-<div class="gallery-item reveal">
-<img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20num%20Jardim%20Tropical.png" alt="Sedan Kia Preto">
-<div class="gallery-caption"><h3>Sedan Kia Preto</h3></div>
-</div>
-
-<div class="gallery-item reveal">
-<img loading="lazy" src="imagens/Toyota%20Hilux%20Prateada%20sob%20Sombra%20Arvoreada.png" alt="Toyota Hilux Prateada">
-<div class="gallery-caption"><h3>Toyota Hilux Prateada</h3></div>
-</div>
-
-<div class="gallery-item reveal">
-<img loading="lazy" src="imagens/Toyota%20Land%20Cruiser%20Branco%20ao%20Sol.png" alt="Toyota Land Cruiser Branco">
-<div class="gallery-caption"><h3>Toyota Land Cruiser Branco</h3></div>
-</div>
-
-</div>
-</div>
-</section>
-
-<section class="advantages">
-<div class="container">
-<div class="section-title">
-<span>PORQUÊ ESCOLHER-NOS</span>
-<h2>O nosso compromisso</h2>
-</div>
-<div class="advantages-grid">
-<div class="advantage reveal">
-<div>🤝</div>
-<strong>Confiança</strong>
-<p>Valorizamos a transparência e a confiança em cada negociação.</p>
-</div>
-<div class="advantage reveal">
-<div>⚡</div>
-<strong>Eficiência</strong>
-<p>Procuramos proporcionar processos simples, rápidos e organizados.</p>
-</div>
-<div class="advantage reveal">
-<div>🛡️</div>
-<strong>Profissionalismo</strong>
-<p>Atendimento dedicado às necessidades de cada cliente.</p>
-</div>
-</div>
-</div>
-</section>
-
-<section class="contact" id="contactos">
-<div class="container">
-<div class="section-title">
-<span>ESTAMOS DISPONÍVEIS</span>
-<h2>Vamos conversar?</h2>
-</div>
-<div class="contact-grid">
-<div class="contact-info">
-<h2>XPRESS ANGOLA</h2>
-<p>A sua próxima oportunidade pode começar com uma simples conversa.</p>
-<div class="contact-detail">
-<strong>📞 Contactos</strong>
-<a href="tel:+244938620208">+244 938 620 208</a><br>
-<a href="tel:+244923115887">+244 923 115 887</a><br>
-<a href="tel:+244951603355">+244 951 603 355</a>
-</div>
-<div class="contact-detail">
-<strong>📍 Localização</strong>
-Luanda, Condomínio Girassol, Rua das Acácias.
-</div>
-<a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Contactar pelo WhatsApp</a>
-</div>
-
-<div class="contact-form">
-<h3>Solicitar informações</h3>
-<form id="contactForm">
-<input type="text" id="nome" placeholder="O seu nome" required>
-<input type="tel" id="telefone" placeholder="O seu número de telefone" required>
-<select id="assunto" required>
-<option value="">Seleccione um serviço</option>
-<option>Compra e venda de viaturas</option>
-<option>Serviços automóveis</option>
-<option>Compra e venda de vivendas</option>
-<option>Arrendamento de moradias</option>
-<option>Compra e venda de terrenos</option>
-<option>Outras informações</option>
-</select>
-<textarea id="mensagem" placeholder="Escreva a sua mensagem..." required></textarea>
-<button type="submit" class="btn btn-red" style="width:100%">Enviar pedido pelo WhatsApp →</button>
-</form>
-</div>
-</div>
-</div>
-</section>
-
+</div></section>
+<section class="advantages"><div class="container"><div class="section-title"><span>PORQUÊ ESCOLHER-NOS</span><h2>O nosso compromisso</h2><p>Trabalhamos para proporcionar uma experiência profissional em cada negócio.</p></div><div class="advantages-grid"><div class="advantage reveal"><div class="advantage-icon">🤝</div><strong>Confiança</strong><p>Valorizamos a transparência e a confiança em cada negociação.</p></div><div class="advantage reveal"><div class="advantage-icon">⚡</div><strong>Eficiência</strong><p>Procuramos proporcionar processos simples, rápidos e organizados.</p></div><div class="advantage reveal"><div class="advantage-icon">🛡️</div><strong>Profissionalismo</strong><p>Atendimento dedicado às necessidades de cada cliente.</p></div></div></div></section>
+<section class="contact" id="contactos"><div class="container"><div class="section-title"><span>ESTAMOS DISPONÍVEIS</span><h2>Vamos conversar?</h2><p>Entre em contacto connosco e descubra as nossas oportunidades.</p></div><div class="contact-grid"><div class="contact-info"><h2>XPRESS ANGOLA</h2><p>A sua próxima oportunidade pode começar com uma simples conversa. Estamos disponíveis para o ajudar.</p><div class="contact-detail"><strong>📞 Contactos telefónicos</strong><a href="tel:+244938620208">+244 938 620 208</a><br><a href="tel:+244923115887">+244 923 115 887</a><br><a href="tel:+244951603355">+244 951 603 355</a></div><div class="contact-detail"><strong>📍 Localização</strong>Luanda, Condomínio Girassol, Rua das Acácias.</div><div class="contact-detail"><strong>📱 Instagram</strong>@XPRESS ANGOLA</div><a href="https://wa.me/244938620208" class="btn btn-red" target="_blank" rel="noopener">Contactar pelo WhatsApp</a></div><div class="contact-form"><h3>Solicitar informações</h3><form id="contactForm"><input type="text" id="nome" placeholder="O seu nome" required><input type="tel" id="telefone" placeholder="O seu número de telefone" required><select id="assunto" required><option value="">Seleccione um serviço</option><option>Compra e venda de viaturas</option><option>Serviços automóveis</option><option>Compra e venda de vivendas</option><option>Arrendamento de moradias</option><option>Compra e venda de terrenos</option><option>Outras informações</option></select><textarea id="mensagem" placeholder="Escreva a sua mensagem..." required></textarea><button type="submit" class="btn btn-red" style="width:100%">Enviar pedido pelo WhatsApp →</button></form></div></div></div></section>
 </main>
-
-<footer>
-<div class="footer-content">
-<div>
-<div class="logo">XPRESS<span>.</span><small>ANGOLA · MOBILIDADE & CONFORTO</small></div>
-<p>Especialistas em intermediação e vendas nos sectores automóvel e imobiliário.</p>
-</div>
-<div class="footer-links">
-<h3>Navegação</h3>
-<a href="#inicio">Início</a>
-<a href="#sobre">Sobre nós</a>
-<a href="#servicos">Serviços</a>
-<a href="#galeria">Galeria</a>
-<a href="#contactos">Contactos</a>
-</div>
-<div class="footer-links">
-<h3>Contactos</h3>
-<a href="tel:+244938620208">938 620 208</a>
-<a href="tel:+244923115887">923 115 887</a>
-<a href="tel:+244951603355">951 603 355</a>
-</div>
-</div>
-<div class="copyright">© <span id="ano"></span> XPRESS ANGOLA. Todos os direitos reservados.</div>
-</footer>
-
-<a href="https://wa.me/244938620208" class="whatsapp-float" target="_blank">✆</a>
-
+<footer><div class="footer-content"><div><div class="logo">XPRESS<span>.</span><small>ANGOLA · MOBILIDADE & CONFORTO</small></div><p>Especialistas em intermediação e vendas nos sectores automóvel e imobiliário. Confiança, profissionalismo e eficiência.</p></div><div class="footer-links"><h3>Navegação</h3><a href="#inicio">Início</a><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#contactos">Contactos</a></div><div class="footer-links"><h3>Contactos</h3><a href="tel:+244938620208">938 620 208</a><a href="tel:+244923115887">923 115 887</a><a href="tel:+244951603355">951 603 355</a></div></div><div class="copyright">© <span id="ano"></span> XPRESS ANGOLA. Todos os direitos reservados.</div></footer>
+<a href="https://wa.me/244938620208" class="whatsapp-float" target="_blank" rel="noopener">✆</a>
 <script>
-function toggleMenu(){
-document.getElementById("navLinks").classList.toggle("show");
-}
-
-function closeMenu(){
-document.getElementById("navLinks").classList.remove("show");
-}
-
-document.getElementById("contactForm").addEventListener("submit",function(e){
-e.preventDefault();
-
-const nome=document.getElementById("nome").value.trim();
-const telefone=document.getElementById("telefone").value.trim();
-const assunto=document.getElementById("assunto").value;
-const mensagem=document.getElementById("mensagem").value.trim();
-
-if(!nome||!telefone||!assunto||!mensagem){
-alert("Por favor, preencha todos os campos.");
-return;
-}
-
-const texto="Olá XPRESS ANGOLA!\n\nNome: "+nome+"\nTelefone: "+telefone+"\nServiço: "+assunto+"\nMensagem: "+mensagem;
-
-window.open("https://wa.me/244938620208?text="+encodeURIComponent(texto),"_blank");
-});
-
-const obs=new IntersectionObserver((es)=>{
-es.forEach(en=>{
-if(en.isIntersecting){
-en.target.classList.add("active");
-obs.unobserve(en.target);
-}
-});
-},{threshold:0.12});
-
-document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
-
+function toggleMenu(){document.getElementById("navLinks").classList.toggle("show");}
+function closeMenu(){document.getElementById("navLinks").classList.remove("show");}
+document.getElementById("contactForm").addEventListener("submit",function(e){e.preventDefault();const nome=document.getElementById("nome").value.trim();const telefone=document.getElementById("telefone").value.trim();const assunto=document.getElementById("assunto").value;const mensagem=document.getElementById("mensagem").value.trim();if(!nome||!telefone||!assunto||!mensagem){alert("Por favor, preencha todos os campos.");return;}const texto="Olá XPRESS ANGOLA!\n\nNome: "+nome+"\nTelefone: "+telefone+"\nServiço: "+assunto+"\nMensagem: "+mensagem;window.open("https://wa.me/244938620208?text="+encodeURIComponent(texto),"_blank");});
+const obs=new IntersectionObserver((es)=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("active");obs.unobserve(en.target);}});},{threshold:0.12});document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
 document.getElementById("ano").textContent=new Date().getFullYear();
 </script>
-
 </body>
 </html>
