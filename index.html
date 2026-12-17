@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-AO">
 <head>
@@ -15,9 +16,11 @@
 <meta property="og:description" content="Viaturas, serviços automóveis, vivendas e terrenos. Descubra as oportunidades da XPRESS ANGOLA em Luanda.">
 <meta property="og:url" content="https://emanuelluchale541-cell.github.io/xpress-angola/">
 <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
 :root{--azul:#081629;--vermelho:#d71935;--fundo:#f4f6f9;}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
@@ -95,39 +98,300 @@ footer{background:#050e1b;color:white;padding:55px 7% 25px;}
 .whatsapp-float{position:fixed;bottom:23px;right:20px;width:58px;height:58px;border-radius:50%;background:#20c968;display:flex;align-items:center;justify-content:center;color:white;font-size:27px;z-index:999;}
 .reveal{opacity:0;transform:translateY(30px);transition:.8s ease;}
 .reveal.active{opacity:1;transform:translateY(0);}
-@media(max-width:850px){.menu-btn{display:block;}.nav-links{position:absolute;top:72px;left:0;width:100%;background:var(--azul);display:none;flex-direction:column;padding:25px;gap:25px;}.nav-links.show{display:flex;}.about-grid,.contact-grid{grid-template-columns:1fr;}.service-grid{grid-template-columns:1fr;}.gallery-grid{grid-template-columns:repeat(2,1fr);}}
-@media(max-width:520px){section{padding:70px 6%;}.gallery-grid{grid-template-columns:1fr;}.gallery-item{height:250px;}}
+@media(max-width:850px){
+.menu-btn{display:block;}
+.nav-links{position:absolute;top:72px;left:0;width:100%;background:var(--azul);display:none;flex-direction:column;padding:25px;gap:25px;}
+.nav-links.show{display:flex;}
+.about-grid,.contact-grid{grid-template-columns:1fr;}
+.service-grid{grid-template-columns:1fr;}
+.gallery-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:520px){
+section{padding:70px 6%;}
+.gallery-grid{grid-template-columns:1fr;}
+.gallery-item{height:250px;}
+}
 </style>
 </head>
+
 <body>
-<header><nav class="navbar"><a href="#inicio" class="logo">XPRESS<span>.</span><small>ANGOLA · MOBILIDADE & CONFORTO</small></a><button class="menu-btn" onclick="toggleMenu()" id="menuBtn">☰</button><div class="nav-links" id="navLinks"><a href="#inicio" onclick="closeMenu()">Início</a><a href="#sobre" onclick="closeMenu()">Sobre nós</a><a href="#servicos" onclick="closeMenu()">Serviços</a><a href="#galeria" onclick="closeMenu()">Galeria</a><a href="#contactos" class="nav-contact" onclick="closeMenu()">Contactar</a></div></nav></header>
-<main>
-<section class="hero" id="inicio"><div class="hero-content"><div class="tag">XPRESS ANGOLA · EXCELÊNCIA E CONFIANÇA</div><h1>Mobilidade e<br><span>Conforto</span> para<br>o seu futuro.</h1><p>Somos especializados em intermediação e vendas nos sectores automóvel e imobiliário. Ligamos pessoas às melhores oportunidades com profissionalismo, transparência e eficiência.</p><div class="hero-buttons"><a href="#servicos" class="btn btn-red">Conheça os nossos serviços</a><a href="#contactos" class="btn btn-outline">Fale connosco</a></div></div></section>
-<section class="about" id="sobre"><div class="container about-grid"><div class="about-image reveal"><div class="about-badge">XPRESS ANGOLA<br>MOBILIDADE & CONFORTO</div></div><div class="about-text reveal"><div class="tag" style="color:#d71935;background:#f3f4f6">QUEM SOMOS</div><h2>Mais do que negócios, construímos confiança.</h2><p>A XPRESS ANGOLA é um grupo especializado em intermediação e vendas, actuando tanto no sector imobiliário como no automóvel.</p><div class="check"><span>✓</span> Compradores qualificados.</div><div class="check"><span>✓</span> Venda segura e transparente.</div><div class="check"><span>✓</span> Atendimento profissional.</div><div class="check"><span>✓</span> Processo rápido e eficiente.</div></div></div></section>
-<section class="services" id="servicos"><div class="container"><div class="section-title"><span>O QUE FAZEMOS</span><h2>Os nossos serviços</h2><p>Soluções completas para as suas necessidades automóveis e imobiliárias.</p></div><div class="service-grid"><div class="service-card reveal"><div class="service-icon">🚘</div><h3>Serviços Automóveis</h3><ul><li>Compra e venda de viaturas</li><li>Aplicação de fumo a laser</li><li>Lavagem do interior</li><li>Venda de acessórios</li><li>Electricidade automóvel</li><li>Diagnóstico automóvel</li></ul><a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Solicitar informações</a></div><div class="service-card reveal"><div class="service-icon">🏡</div><h3>Serviços Imobiliários</h3><ul><li>Compra e venda de vivendas</li><li>Arrendamento de moradias</li><li>Compra e venda de terrenos</li><li>Intermediação imobiliária</li><li>Acompanhamento de negócios</li></ul><a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Solicitar informações</a></div></div></div></section>
-<section class="gallery" id="galeria"><div class="container"><div class="section-title"><span>O NOSSO UNIVERSO</span><h2>Mobilidade & Imobiliário</h2><p>Conheça os sectores em que actuamos.</p></div>
-<div class="gallery-grid">
-<div class="gallery-item reveal"><img loading="lazy" src="imagens/Hyundai%20Vermelho%20na%20Entrada%20de%20Casa.png" alt="Hyundai Vermelho"><div class="gallery-caption"><h3>Hyundai Vermelho</h3></div></div>
-<div class="gallery-item reveal"><img loading="lazy" src="imagens/Mitsubishi%20Pajero%20sob%20c%C3%A9u%20azul%20e%20flores.png" alt="Mitsubishi Pajero"><div class="gallery-caption"><h3>Mitsubishi Pajero</h3></div></div>
-<div class="gallery-item reveal"><img loading="lazy" src="imagens/SUV%20Hyundai%20Branco%20ao%20Sol.png" alt="SUV Hyundai Branco"><div class="gallery-caption"><h3>SUV Hyundai Branco</h3></div></div>
-<div class="gallery-item reveal"><img loading="lazy" src="imagens/SUV%20Vermelho%20no%20Jardim%20Tropical.png" alt="SUV Vermelho"><div class="gallery-caption"><h3>SUV Vermelho</h3></div></div>
-<div class="gallery-item reveal"><img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20na%20Rua%20Arborizada.png" alt="Sedan Kia Preto"><div class="gallery-caption"><h3>Sedan Kia Preto</h3></div></div>
-<div class="gallery-item reveal"><img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20num%20Jardim%20Tropical.png" alt="Sedan Kia Preto"><div class="gallery-caption"><h3>Sedan Kia Preto</h3></div></div>
-<div class="gallery-item reveal"><img loading="lazy" src="imagens/Toyota%20Hilux%20Prateada%20sob%20Sombra%20Arvoreada.png" alt="Toyota Hilux Prateada"><div class="gallery-caption"><h3>Toyota Hilux Prateada</h3></div></div>
-<div class="gallery-item reveal"><img loading="lazy" src="imagens/Toyota%20Land%20Cruiser%20Branco%20ao%20Sol.png" alt="Toyota Land Cruiser Branco"><div class="gallery-caption"><h3>Toyota Land Cruiser Branco</h3></div></div>
+
+<header>
+<nav class="navbar">
+<a href="#inicio" class="logo">XPRESS<span>.</span><small>ANGOLA · MOBILIDADE & CONFORTO</small></a>
+<button class="menu-btn" onclick="toggleMenu()" id="menuBtn">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="#inicio" onclick="closeMenu()">Início</a>
+<a href="#sobre" onclick="closeMenu()">Sobre nós</a>
+<a href="#servicos" onclick="closeMenu()">Serviços</a>
+<a href="#galeria" onclick="closeMenu()">Galeria</a>
+<a href="#contactos" class="nav-contact" onclick="closeMenu()">Contactar</a>
 </div>
-</div></section>
-<section class="advantages"><div class="container"><div class="section-title"><span>PORQUÊ ESCOLHER-NOS</span><h2>O nosso compromisso</h2></div><div class="advantages-grid"><div class="advantage reveal"><div>🤝</div><strong>Confiança</strong><p>Valorizamos a transparência e a confiança em cada negociação.</p></div><div class="advantage reveal"><div>⚡</div><strong>Eficiência</strong><p>Procuramos proporcionar processos simples, rápidos e organizados.</p></div><div class="advantage reveal"><div>🛡️</div><strong>Profissionalismo</strong><p>Atendimento dedicado às necessidades de cada cliente.</p></div></div></div></section>
-<section class="contact" id="contactos"><div class="container"><div class="section-title"><span>ESTAMOS DISPONÍVEIS</span><h2>Vamos conversar?</h2></div><div class="contact-grid"><div class="contact-info"><h2>XPRESS ANGOLA</h2><p>A sua próxima oportunidade pode começar com uma simples conversa.</p><div class="contact-detail"><strong>📞 Contactos</strong><a href="tel:+244938620208">+244 938 620 208</a><br><a href="tel:+244923115887">+244 923 115 887</a><br><a href="tel:+244951603355">+244 951 603 355</a></div><div class="contact-detail"><strong>📍 Localização</strong>Luanda, Condomínio Girassol, Rua das Acácias.</div><a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Contactar pelo WhatsApp</a></div><div class="contact-form"><h3>Solicitar informações</h3><form id="contactForm"><input type="text" id="nome" placeholder="O seu nome" required><input type="tel" id="telefone" placeholder="O seu número de telefone" required><select id="assunto" required><option value="">Seleccione um serviço</option><option>Compra e venda de viaturas</option><option>Serviços automóveis</option><option>Compra e venda de vivendas</option><option>Arrendamento de moradias</option><option>Compra e venda de terrenos</option><option>Outras informações</option></select><textarea id="mensagem" placeholder="Escreva a sua mensagem..." required></textarea><button type="submit" class="btn btn-red" style="width:100%">Enviar pedido pelo WhatsApp →</button></form></div></div></div></section>
+</nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+<div class="hero-content">
+<div class="tag">XPRESS ANGOLA · EXCELÊNCIA E CONFIANÇA</div>
+<h1>Mobilidade e<br><span>Conforto</span> para<br>o seu futuro.</h1>
+<p>Somos especializados em intermediação e vendas nos sectores automóvel e imobiliário. Ligamos pessoas às melhores oportunidades com profissionalismo, transparência e eficiência.</p>
+<div class="hero-buttons">
+<a href="#servicos" class="btn btn-red">Conheça os nossos serviços</a>
+<a href="#contactos" class="btn btn-outline">Fale connosco</a>
+</div>
+</div>
+</section>
+
+<section class="about" id="sobre">
+<div class="container about-grid">
+<div class="about-image reveal">
+<div class="about-badge">XPRESS ANGOLA<br>MOBILIDADE & CONFORTO</div>
+</div>
+<div class="about-text reveal">
+<div class="tag" style="color:#d71935;background:#f3f4f6">QUEM SOMOS</div>
+<h2>Mais do que negócios, construímos confiança.</h2>
+<p>A XPRESS ANGOLA é um grupo especializado em intermediação e vendas, actuando tanto no sector imobiliário como no automóvel.</p>
+<div class="check"><span>✓</span> Compradores qualificados.</div>
+<div class="check"><span>✓</span> Venda segura e transparente.</div>
+<div class="check"><span>✓</span> Atendimento profissional.</div>
+<div class="check"><span>✓</span> Processo rápido e eficiente.</div>
+</div>
+</div>
+</section>
+
+<section class="services" id="servicos">
+<div class="container">
+<div class="section-title">
+<span>O QUE FAZEMOS</span>
+<h2>Os nossos serviços</h2>
+<p>Soluções completas para as suas necessidades automóveis e imobiliárias.</p>
+</div>
+<div class="service-grid">
+<div class="service-card reveal">
+<div class="service-icon">🚘</div>
+<h3>Serviços Automóveis</h3>
+<ul>
+<li>Compra e venda de viaturas</li>
+<li>Aplicação de fumo a laser</li>
+<li>Lavagem do interior</li>
+<li>Venda de acessórios</li>
+<li>Electricidade automóvel</li>
+<li>Diagnóstico automóvel</li>
+</ul>
+<a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Solicitar informações</a>
+</div>
+<div class="service-card reveal">
+<div class="service-icon">🏡</div>
+<h3>Serviços Imobiliários</h3>
+<ul>
+<li>Compra e venda de vivendas</li>
+<li>Arrendamento de moradias</li>
+<li>Compra e venda de terrenos</li>
+<li>Intermediação imobiliária</li>
+<li>Acompanhamento de negócios</li>
+</ul>
+<a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Solicitar informações</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="gallery" id="galeria">
+<div class="container">
+<div class="section-title">
+<span>O NOSSO UNIVERSO</span>
+<h2>Mobilidade & Imobiliário</h2>
+<p>Conheça os sectores em que actuamos.</p>
+</div>
+
+<div class="gallery-grid">
+
+<div class="gallery-item reveal">
+<img loading="lazy" src="imagens/Hyundai%20Vermelho%20na%20Entrada%20de%20Casa.png" alt="Hyundai Vermelho">
+<div class="gallery-caption"><h3>Hyundai Vermelho</h3></div>
+</div>
+
+<div class="gallery-item reveal">
+<img loading="lazy" src="imagens/Mitsubishi%20Pajero%20sob%20c%C3%A9u%20azul%20e%20flores.png" alt="Mitsubishi Pajero">
+<div class="gallery-caption"><h3>Mitsubishi Pajero</h3></div>
+</div>
+
+<div class="gallery-item reveal">
+<img loading="lazy" src="imagens/SUV%20Hyundai%20Branco%20ao%20Sol.png" alt="SUV Hyundai Branco">
+<div class="gallery-caption"><h3>SUV Hyundai Branco</h3></div>
+</div>
+
+<div class="gallery-item reveal">
+<img loading="lazy" src="imagens/SUV%20Vermelho%20num%20Jardim%20Tropical.png" alt="SUV Vermelho">
+<div class="gallery-caption"><h3>SUV Vermelho</h3></div>
+</div>
+
+<div class="gallery-item reveal">
+<img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20na%20Rua%20Arborizada.png" alt="Sedan Kia Preto">
+<div class="gallery-caption"><h3>Sedan Kia Preto</h3></div>
+</div>
+
+<div class="gallery-item reveal">
+<img loading="lazy" src="imagens/Sedan%20Kia%20Preto%20num%20Jardim%20Tropical.png" alt="Sedan Kia Preto">
+<div class="gallery-caption"><h3>Sedan Kia Preto</h3></div>
+</div>
+
+<div class="gallery-item reveal">
+<img loading="lazy" src="imagens/Toyota%20Hilux%20Prateada%20sob%20Sombra%20Arvoreada.png" alt="Toyota Hilux Prateada">
+<div class="gallery-caption"><h3>Toyota Hilux Prateada</h3></div>
+</div>
+
+<div class="gallery-item reveal">
+<img loading="lazy" src="imagens/Toyota%20Land%20Cruiser%20Branco%20ao%20Sol.png" alt="Toyota Land Cruiser Branco">
+<div class="gallery-caption"><h3>Toyota Land Cruiser Branco</h3></div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="advantages">
+<div class="container">
+<div class="section-title">
+<span>PORQUÊ ESCOLHER-NOS</span>
+<h2>O nosso compromisso</h2>
+</div>
+<div class="advantages-grid">
+<div class="advantage reveal">
+<div>🤝</div>
+<strong>Confiança</strong>
+<p>Valorizamos a transparência e a confiança em cada negociação.</p>
+</div>
+<div class="advantage reveal">
+<div>⚡</div>
+<strong>Eficiência</strong>
+<p>Procuramos proporcionar processos simples, rápidos e organizados.</p>
+</div>
+<div class="advantage reveal">
+<div>🛡️</div>
+<strong>Profissionalismo</strong>
+<p>Atendimento dedicado às necessidades de cada cliente.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contactos">
+<div class="container">
+<div class="section-title">
+<span>ESTAMOS DISPONÍVEIS</span>
+<h2>Vamos conversar?</h2>
+</div>
+<div class="contact-grid">
+<div class="contact-info">
+<h2>XPRESS ANGOLA</h2>
+<p>A sua próxima oportunidade pode começar com uma simples conversa.</p>
+<div class="contact-detail">
+<strong>📞 Contactos</strong>
+<a href="tel:+244938620208">+244 938 620 208</a><br>
+<a href="tel:+244923115887">+244 923 115 887</a><br>
+<a href="tel:+244951603355">+244 951 603 355</a>
+</div>
+<div class="contact-detail">
+<strong>📍 Localização</strong>
+Luanda, Condomínio Girassol, Rua das Acácias.
+</div>
+<a href="https://wa.me/244938620208" class="btn btn-red" target="_blank">Contactar pelo WhatsApp</a>
+</div>
+
+<div class="contact-form">
+<h3>Solicitar informações</h3>
+<form id="contactForm">
+<input type="text" id="nome" placeholder="O seu nome" required>
+<input type="tel" id="telefone" placeholder="O seu número de telefone" required>
+<select id="assunto" required>
+<option value="">Seleccione um serviço</option>
+<option>Compra e venda de viaturas</option>
+<option>Serviços automóveis</option>
+<option>Compra e venda de vivendas</option>
+<option>Arrendamento de moradias</option>
+<option>Compra e venda de terrenos</option>
+<option>Outras informações</option>
+</select>
+<textarea id="mensagem" placeholder="Escreva a sua mensagem..." required></textarea>
+<button type="submit" class="btn btn-red" style="width:100%">Enviar pedido pelo WhatsApp →</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
 </main>
-<footer><div class="footer-content"><div><div class="logo">XPRESS<span>.</span><small>ANGOLA · MOBILIDADE & CONFORTO</small></div><p>Especialistas em intermediação e vendas nos sectores automóvel e imobiliário.</p></div><div class="footer-links"><h3>Navegação</h3><a href="#inicio">Início</a><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#contactos">Contactos</a></div><div class="footer-links"><h3>Contactos</h3><a href="tel:+244938620208">938 620 208</a><a href="tel:+244923115887">923 115 887</a><a href="tel:+244951603355">951 603 355</a></div></div><div class="copyright">© <span id="ano"></span> XPRESS ANGOLA. Todos os direitos reservados.</div></footer>
+
+<footer>
+<div class="footer-content">
+<div>
+<div class="logo">XPRESS<span>.</span><small>ANGOLA · MOBILIDADE & CONFORTO</small></div>
+<p>Especialistas em intermediação e vendas nos sectores automóvel e imobiliário.</p>
+</div>
+<div class="footer-links">
+<h3>Navegação</h3>
+<a href="#inicio">Início</a>
+<a href="#sobre">Sobre nós</a>
+<a href="#servicos">Serviços</a>
+<a href="#galeria">Galeria</a>
+<a href="#contactos">Contactos</a>
+</div>
+<div class="footer-links">
+<h3>Contactos</h3>
+<a href="tel:+244938620208">938 620 208</a>
+<a href="tel:+244923115887">923 115 887</a>
+<a href="tel:+244951603355">951 603 355</a>
+</div>
+</div>
+<div class="copyright">© <span id="ano"></span> XPRESS ANGOLA. Todos os direitos reservados.</div>
+</footer>
+
 <a href="https://wa.me/244938620208" class="whatsapp-float" target="_blank">✆</a>
+
 <script>
-function toggleMenu(){document.getElementById("navLinks").classList.toggle("show");}
-function closeMenu(){document.getElementById("navLinks").classList.remove("show");}
-document.getElementById("contactForm").addEventListener("submit",function(e){e.preventDefault();const nome=document.getElementById("nome").value.trim();const telefone=document.getElementById("telefone").value.trim();const assunto=document.getElementById("assunto").value;const mensagem=document.getElementById("mensagem").value.trim();if(!nome||!telefone||!assunto||!mensagem){alert("Por favor, preencha todos os campos.");return;}const texto="Olá XPRESS ANGOLA!\n\nNome: "+nome+"\nTelefone: "+telefone+"\nServiço: "+assunto+"\nMensagem: "+mensagem;window.open("https://wa.me/244938620208?text="+encodeURIComponent(texto),"_blank");});
-const obs=new IntersectionObserver((es)=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("active");obs.unobserve(en.target);}});},{threshold:0.12});document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
+function toggleMenu(){
+document.getElementById("navLinks").classList.toggle("show");
+}
+
+function closeMenu(){
+document.getElementById("navLinks").classList.remove("show");
+}
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const nome=document.getElementById("nome").value.trim();
+const telefone=document.getElementById("telefone").value.trim();
+const assunto=document.getElementById("assunto").value;
+const mensagem=document.getElementById("mensagem").value.trim();
+
+if(!nome||!telefone||!assunto||!mensagem){
+alert("Por favor, preencha todos os campos.");
+return;
+}
+
+const texto="Olá XPRESS ANGOLA!\n\nNome: "+nome+"\nTelefone: "+telefone+"\nServiço: "+assunto+"\nMensagem: "+mensagem;
+
+window.open("https://wa.me/244938620208?text="+encodeURIComponent(texto),"_blank");
+});
+
+const obs=new IntersectionObserver((es)=>{
+es.forEach(en=>{
+if(en.isIntersecting){
+en.target.classList.add("active");
+obs.unobserve(en.target);
+}
+});
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
+
 document.getElementById("ano").textContent=new Date().getFullYear();
 </script>
+
 </body>
 </html>
+```
